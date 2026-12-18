@@ -44,9 +44,9 @@ On first launch, KerneLab lets you pick the privilege mode that matches your dev
 
 | Mode | Requirements | Available Capabilities |
 | :--- | :--- | :--- |
-| **Root** | KernelSU, KernelSU-Next, SukiSU, APatch, or Magisk | Full suite: A/B Partition Flasher & Backup (`boot`, `init_boot`, `vendor_boot`, `vendor_kernel_boot`, `recovery`, `dtbo`, `vbmeta`, `vbmeta_system`), Sysfs CPU/GPU/ZRAM/VM/I/O/TCP Tuner, Smart Charge Limit & Bypass, Wakelocks, Deep Cache Wipe, Native Gaming Engines (`fas-rs` / `AsoulOpt`), HyperOS Suite, SurfaceFlinger Display Controls, and Notification Quick-Control Menu. |
-| **Shizuku (Rootless)** | Shizuku v13+ (Wireless ADB) | No-root power tools: App Freezer, App Standby Buckets, AppOps, Refresh Rate Lock (`60/90/120 Hz`), ART Dexopt (`cmd package compile`), Clear All Apps Cache, Live `logcat`, Running Services, Thermal HAL inspection, FPS Recorder, and Xiaomi MSA Ad Blocker. |
-| **Basic (Standard)** | Standard Android permissions | Kernel Releases Browser & Compare, Boot/VBMeta Image Inspector, Live Telemetry & Thermal sysfs readouts, Floating HUD, Battery Monitor + Target % / Full Charge Alerts, Charging History, and Rust Native CPU/UFS/Throttling Benchmarks. |
+| **Root** | KernelSU, KernelSU-Next, SukiSU, APatch, or Magisk | Full suite: A/B Partition Flasher & Backup (`boot`, `init_boot`, `vendor_boot`, `vendor_kernel_boot`, `recovery`, `dtbo`, `vbmeta`, `vbmeta_system`), Sysfs CPU/GPU/ZRAM/VM/I/O/TCP Tuner, Smart Charge Limit & Bypass (Pro), Wakelocks, Deep Cache Wipe, Native Gaming Engines (`fas-rs` / `AsoulOpt`), HyperOS Power Suite (Pro), SurfaceFlinger Display Controls (Pro), and Notification Quick-Control Menu (HUD, Performance Modes, Refresh Rate, Pro Charging). |
+| **Shizuku (Rootless)** | Shizuku v13+ (Wireless ADB) | No-root power tools: App Freezer, App Standby Buckets, AppOps, Refresh Rate Lock (`60/90/120 Hz`), ART Dexopt (`cmd package compile`), Clear All Apps Cache, Live `logcat`, Running Services, Thermal HAL inspection, FPS Recorder (Pro), Xiaomi MSA Ad Blocker, and Notification Quick-Control Menu (HUD, Refresh Rate). |
+| **Basic (Standard)** | Standard Android permissions | Kernel Releases Browser & Compare, Boot/VBMeta Image Inspector, Live Telemetry & Thermal sysfs readouts, Floating HUD, Notification Quick-Control Menu (HUD & Monitor controls), Battery Monitor + Target % / Full Charge Alerts, Charging History, and Rust Native CPU/UFS/Throttling Benchmarks. |
 
 ---
 

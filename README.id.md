@@ -44,9 +44,9 @@ Saat pertama kali dibuka, KerneLab menyediakan 3 mode sesuai hak akses perangkat
 
 | Mode | Persyaratan | Kemampuan yang Tersedia |
 | :--- | :--- | :--- |
-| **Root** | KernelSU, KernelSU-Next, SukiSU, APatch, atau Magisk | Fitur penuh: Flasher & Backup Partisi A/B (`boot`, `init_boot`, `vendor_boot`, `vendor_kernel_boot`, `recovery`, `dtbo`, `vbmeta`, `vbmeta_system`), Tuner Sysfs CPU/GPU/ZRAM/VM/I/O/TCP, Smart Charge Limit & Bypass, Wakelocks, Deep Cache Wipe, Mesin Gaming Native (`fas-rs` / `AsoulOpt`), HyperOS Suite, Kontrol Layar SurfaceFlinger, serta Menu Kontrol Cepat Notifikasi. |
-| **Shizuku (Tanpa Root)** | Shizuku v13+ (Wireless ADB) | Kontrol sistem tanpa root: App Freezer, Standby Bucket, AppOps, Kunci Refresh Rate (`60/90/120 Hz`), ART Dexopt (`cmd package compile`), Clear All Apps Cache, `logcat` live, Running Services, inspeksi Thermal HAL, Perekam FPS, dan Xiaomi MSA Ad Blocker. |
-| **Basic (Standar)** | Izin Android standar | Browser Rilis Kernel & Komparasi, Inspektor Boot/VBMeta Image, Telemetri Live & sensor thermal sysfs, Floating HUD, Monitor Baterai + Peringatan Target % / Penuh, Riwayat Baterai, serta Benchmark Native Rust CPU/UFS/Throttling. |
+| **Root** | KernelSU, KernelSU-Next, SukiSU, APatch, atau Magisk | Fitur penuh: Flasher & Backup Partisi A/B (`boot`, `init_boot`, `vendor_boot`, `vendor_kernel_boot`, `recovery`, `dtbo`, `vbmeta`, `vbmeta_system`), Tuner Sysfs CPU/GPU/ZRAM/VM/I/O/TCP, Smart Charge Limit & Bypass (Pro), Wakelocks, Deep Cache Wipe, Mesin Gaming Native (`fas-rs` / `AsoulOpt`), HyperOS Power Suite (Pro), Kontrol Layar SurfaceFlinger (Pro), serta Menu Kontrol Cepat Notifikasi (HUD, Mode Performa, Refresh Rate, Charging Pro). |
+| **Shizuku (Tanpa Root)** | Shizuku v13+ (Wireless ADB) | Kontrol sistem tanpa root: App Freezer, Standby Bucket, AppOps, Kunci Refresh Rate (`60/90/120 Hz`), ART Dexopt (`cmd package compile`), Clear All Apps Cache, `logcat` live, Running Services, inspeksi Thermal HAL, Perekam FPS (Pro), Xiaomi MSA Ad Blocker, dan Menu Kontrol Cepat Notifikasi (HUD, Refresh Rate). |
+| **Basic (Standar)** | Izin Android standar | Browser Rilis Kernel & Komparasi, Inspektor Boot/VBMeta Image, Telemetri Live & sensor thermal sysfs, Floating HUD, Menu Kontrol Cepat Notifikasi (kontrol HUD & Monitor), Monitor Baterai + Peringatan Target % / Penuh, Riwayat Baterai, serta Benchmark Native Rust CPU/UFS/Throttling. |
 
 ---
 
